@@ -466,6 +466,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Official example skills
 - [Claude Community](https://community.anthropic.com) - Discuss skills with other users
 - [Skills Marketplace](https://claude.ai/marketplace) - Discover and share skills
+- [Skillab](https://skillab.online/) - Free library of 34 open-source AI skills and agent templates with live output previews and downloadable ZIP kits
 
 ### Inspiration & Use Cases
 
